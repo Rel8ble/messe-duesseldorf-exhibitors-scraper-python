@@ -31,7 +31,7 @@ def fetch(fairs, countries, tags, keyword, email_only, limit):
     if keyword:
         run_input["keyword"] = keyword
     run = client.actor(ACTOR).call(run_input=run_input)
-    return list(client.dataset(run["defaultDatasetId"]).iterate_items())
+    return list(client.dataset(run.default_dataset_id).iterate_items())
 
 
 def hall_key(hall):

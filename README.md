@@ -27,7 +27,7 @@ run = client.actor("rel8ble/messe-duesseldorf-exhibitors-scraper").call(run_inpu
     "maxResultsPerFair": 0,             # 0 = the whole list
     "withEmailOnly": True,
 })
-for e in client.dataset(run["defaultDatasetId"]).iterate_items():
+for e in client.dataset(run.default_dataset_id).iterate_items():
     print(e["hallStand"], "|", e["companyName"], "|", e["country"], "|", e["email"])
 ```
 
