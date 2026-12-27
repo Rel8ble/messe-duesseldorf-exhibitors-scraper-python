@@ -120,7 +120,7 @@ Fill rates on those 20 rows: e-mail 95%, phone 100%, website 95%, street address
 
 ## Price and limits
 
-- $0.95 per 1,000 exhibitors with the full profile, no start fee; filtered rows, sister-fair rows and failed requests are not charged.
+- $1.50 per 1,000 exhibitors with the full profile, no start fee; filtered rows, sister-fair rows and failed requests are not charged.
 - Each fair shows its current or most recent edition (`event` says which).
 - Directory-only runs are fast (MEDICA's 3,810 exhibitors in 11.9 seconds locally); with full profiles each exhibitor is one more request, so a whole MEDICA run takes tens of minutes.
 - Contact-person names are never collected. Cold e-mail rules (GDPR, CAN-SPAM) still apply to how you use business contacts.
